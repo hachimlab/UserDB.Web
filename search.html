@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodemaoUserDB - 搜索结果</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-left">
+                <a href="index.html" class="logo">Codemao UserDB</a>
+            </div>
+            <div class="navbar-right">
+                <a href="index.html" class="nav-link active">查询</a>
+                <a href="submit.html" class="nav-link">提交账号</a>
+                <a href="https://github.com/hachimlab/UserDB" class="nav-link">GitHub</a>
+                <a href="https://udbapi.hachimlab.top/" class="nav-link">API</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="results-container">
+            <div class="results-header">
+                <form id="search-form" action="search.html" method="GET">
+                    <input type="text" id="search-input" name="q" placeholder="输入用户昵称以搜索" required>
+                    <button type="submit" class="search-btn" style="display: none;"></button>
+                </form>
+                <div class="results-count">查找到0个用户</div>
+            </div>
+
+            <div id="search-results">
+                <!-- 搜索结果将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
